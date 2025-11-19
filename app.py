@@ -13,7 +13,7 @@ args = sys.argv
 import pandas as pd
 
 # print(args[1])
-dog_breeds = pd.read_csv(args[1])
+dog_breeds = pd.read_csv('breed_traits.csv')
 
 # print("Colonnes disponibles :", dog_breeds.columns.tolist())
 
